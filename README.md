@@ -172,6 +172,12 @@ generated from the RLE by [`code/lean_naves.py`](code/lean_naves.py)) puts the c
 
 They use `propext`, `Classical.choice` and `Quot.sound`; CI checks it on every push.
 
+The same ship is proved on the whole plane ℤ², for all four rules from B37/S237 to
+B378/S2378, with Mathlib in
+[b37s2378-c5-spaceship-lean](https://github.com/joelcanary/b37s2378-c5-spaceship-lean),
+registered in Palomar as
+[PALOMAR-2026-12-08-000058](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000058).
+
 ```
 #N c/5 spaceship of B37/S2378 (177 cells)
 #C Mirror-symmetric, found by a row-by-row search, November 2026.
