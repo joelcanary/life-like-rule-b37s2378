@@ -148,8 +148,16 @@ glider, a diagonal c/6, two orthogonal c/2 and one each at c/3, 2c/5 and c/4) an
 four. It has orthogonal c/5 ships in many other rules, but none that works in any rule from
 B37/S237 to B378/S2378. Catagolue (checked on 25 November 2026) has no census of any of those
 four rules, the ones where the c/5 and the second c/4 work; the c/2 and the first c/4 also work in
-other rules, whose censuses we have not searched. We have not checked the ConwayLife forums or
-LifeWiki, so we do not call these ships new.
+other rules, whose censuses we have not searched.
+
+**The c/5 is not the first of these rules.** LifeWiki lists an earlier one:
+[Kermit](https://conwaylife.com/wiki/Kermit), 76 cells, found by Frank Everdij with qfind and
+[posted on the ConwayLife forums](https://conwaylife.com/forums/viewtopic.php?p=141177#p141177)
+on 3 February 2022. It works in every rule from B3/S23 to B378/S2378, Conway's included, so
+B37/S2378 had a c/5 ship before ours; the c/5 here is a different, larger one (it is 15 wide,
+Kermit 23 to 25, which agrees with what the search rules out above). We looked for earlier c/5
+ships on LifeWiki and the forums on 9 December 2026; we have not done the same for the c/2 and
+the two c/4, so we do not call any of the four new.
 
 **Checked.** [`code/naves.py`](code/naves.py) runs each ship until its shape comes back,
 measures it in every phase, checks the mirror symmetry, computes the rule range from the
