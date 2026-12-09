@@ -146,18 +146,33 @@ no c/6 ship of this rule.
 (`glider.db`, checked on 20 November 2026) lists seven ships that also work in B37/S2378 (the
 glider, a diagonal c/6, two orthogonal c/2 and one each at c/3, 2c/5 and c/4) and none of these
 four. It has orthogonal c/5 ships in many other rules, but none that works in any rule from
-B37/S237 to B378/S2378. Catagolue (checked on 25 November 2026) has no census of any of those
-four rules, the ones where the c/5 and the second c/4 work; the c/2 and the first c/4 also work in
-other rules, whose censuses we have not searched.
+B37/S237 to B378/S2378. Catagolue (checked on 25 November and 9 December 2026) has no census of
+B37/S237, B37/S2378, B378/S237 or B378/S2378. Of the other rules where the c/2 and the first c/4
+work, it has censuses of DryLife (B37/S23) and of B3/S237, and the only ships of period 2 or 4 in
+them are the glider and, in B3/S237, the lightweight spaceship.
 
 **The c/5 is not the first of these rules.** LifeWiki lists an earlier one:
 [Kermit](https://conwaylife.com/wiki/Kermit), 76 cells, found by Frank Everdij with qfind and
 [posted on the ConwayLife forums](https://conwaylife.com/forums/viewtopic.php?p=141177#p141177)
 on 3 February 2022. It works in every rule from B3/S23 to B378/S2378, Conway's included, so
 B37/S2378 had a c/5 ship before ours; the c/5 here is a different, larger one (it is 15 wide,
-Kermit 23 to 25, which agrees with what the search rules out above). We looked for earlier c/5
-ships on LifeWiki and the forums on 9 December 2026; we have not done the same for the c/2 and
-the two c/4, so we do not call any of the four new.
+Kermit 23 to 25, which agrees with what the search rules out above).
+
+**Nor are the c/2 and the two c/4.** B37/S2378 had ships of both speeds long before these. Some
+come from Conway's Life: LifeWiki gives the rule range B3/S23 – B378/S2378 for the c/2
+[X66](https://conwaylife.com/wiki/X66) and the c/4 [77P4H1V0.1](https://conwaylife.com/wiki/77P4H1V0.1),
+both from 1992. Others need birth on 7: a 97-cell c/4
+[posted by gameoflifeboy](https://conwaylife.com/forums/viewtopic.php?p=18631#p18631) on 12 April 2015,
+which works in B37/S2378 and B378/S2378, and a 47-cell c/2 that LaundryPizza03
+[lists](https://conwaylife.com/forums/viewtopic.php?p=90415#p90415) as found by Rhombic in 2016, for
+B37/S23 to B378/S23678. We reran both and neither is one of ours; the c/4 of 2015 has 97 cells, like
+the second c/4 here, but its populations are 97, 89, 92, 85 and ours are 97, 103, 102, 103.
+
+On 9 December 2026 we looked for the four ships themselves: on LifeWiki (no pattern page has a rule
+range that starts at B3/S237, B37/S23 or B37/S237), on Catagolue (above), and in the 79 forum posts
+that a search for these rules and for DryLife returns, whose 41 patterns in these rules we ran.
+None of them is one of the four. The forum search only finds rules written out in a post, so we
+still do not call any of the four new.
 
 **Checked.** [`code/naves.py`](code/naves.py) runs each ship until its shape comes back,
 measures it in every phase, checks the mirror symmetry, computes the rule range from the
