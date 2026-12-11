@@ -9,6 +9,8 @@
 \usepackage{verbatim}
 \usepackage{microtype}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdfproducer={pdfTeX},pdfcreator={LaTeX}}
+\pdfsuppressptexinfo=-1\pdfinfoomitdate=1\pdftrailerid{}
 
 \input{cifras}
 % The only number not taken from data/: the apgsearch trial of the section on
@@ -19,7 +21,7 @@
 an exhaustive census of $4\times4$ seeds, disk-shaped growth,\\
 and two oscillators with machine-checked periods}
 \author{Joel Cruz Cabrera\thanks{ORCID \href{https://orcid.org/0009-0005-4048-1237}{0009-0005-4048-1237}.}}
-\date{November 2026 (v3)}
+\date{November 2026 (v3); December 2026 (v4)}
 
 \begin{document}
 \maketitle
@@ -143,6 +145,15 @@ search of public GitHub repositories finds no pattern file for any of the six ru
 strings. We found no earlier description of these two oscillators; we could not
 search the ConwayLife forum, and a claim of novelty should be read with that in mind.
 
+\emph{Added in version 4 (December 2026).} The rule itself was not unknown. LifeWiki
+gives rule ranges that contain B37/S2378 for two spaceships of Conway's Life found by
+H.~Holzwart in 1992, the $c/2$ x66~\cite{lifewiki-x66} and the $c/4$
+77P4H1V0.1~\cite{lifewiki-77p4}. On the ConwayLife forum, a $c/4$ spaceship stated for
+B37/S2378 was posted on 12 April 2015~\cite{forum-2015}, and a list posted in 2020
+gives a $c/2$ and a $c/3$ found by Rhombic in 2016 for rule ranges that contain
+B37/S2378~\cite{forum-2020}. We have not searched the forum for the two oscillators of
+this note, so the sentence above about them still holds only for the sources it names.
+
 \paragraph{Machine-checked periods.} The oscillators are encoded in Lean~4~\cite{lean4} on a finite
 board wide enough that no live cell ever reaches its border during the cycle (margins
 of 4 and 7 cells), so the finite evolution coincides with the evolution in the plane.
@@ -251,8 +262,8 @@ grows linearly, with speeds between \velmin{} and \velmax{} cells per generation
 the density inside the core stays between \densmin{} and \densmax{}, the density that
 random soup settles to. The picture is therefore a region of settled-soup texture whose
 edge keeps converting empty space at a roughly constant speed, which makes the area,
-and so the population, quadratic in time; the fitted exponents below 2 reflect the
-early, not yet circular, stage. Gliders escape from the edge throughout.
+and so the population, quadratic in time; the spread of the fitted exponents around 2
+reflects the early, not yet circular, stage. Gliders escape from the edge throughout.
 
 \begin{figure}[h]
 \centering
@@ -309,7 +320,7 @@ The computations, scripts and a first draft of this text were prepared with the 
 of an AI assistant (Claude, Anthropic). The author reviewed the results and is
 responsible for the content.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{gardner1970}
 M.~Gardner, \emph{Mathematical Games: The fantastic combinations of John Conway's new
 solitaire game ``life''}, Scientific American 223 (1970), 120--123.
@@ -320,6 +331,19 @@ LifeWiki, \emph{List of Life-like rules},
 LifeWiki, \emph{List of universal cellular automata},
 \url{https://conwaylife.com/wiki/List_of_universal_cellular_automata} (accessed
 26 September 2026).
+\bibitem{lifewiki-x66}
+LifeWiki, \emph{x66}, \url{https://conwaylife.com/wiki/X66} (accessed 11 December 2026).
+\bibitem{lifewiki-77p4}
+LifeWiki, \emph{77P4H1V0.1}, \url{https://conwaylife.com/wiki/77P4H1V0.1} (accessed
+11 December 2026).
+\bibitem{forum-2015}
+gameoflifeboy, post of 12 April 2015 in \emph{Thread for your accidental discoveries
+that aren't in CGOL}, ConwayLife.com forums,
+\url{https://conwaylife.com/forums/viewtopic.php?p=18631#p18631} (accessed 11 December 2026).
+\bibitem{forum-2020}
+LaundryPizza03, post of 28 February 2020 in \emph{Spaceships in Life-like cellular
+automata}, ConwayLife.com forums,
+\url{https://conwaylife.com/forums/viewtopic.php?p=90415#p90415} (accessed 11 December 2026).
 \bibitem{catagolue}
 A.~P.~Goucher, \emph{Catagolue} and \emph{apgsearch},
 \url{https://catagolue.hatsya.com} (accessed 26 September 2026).
